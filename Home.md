@@ -18,7 +18,8 @@ _Elapsed:_  Indicates the time that took to do the comparison.
 
 To compare files you need to follow the following steps:
 
-1. Run the .exe file
+1. Clone this repository and open in Visual Studio (Recomended 2019) and you must have installed .Net core 2.2.
+2. Run the project and wait for the console application to be launched
 2. Insert the path of the folder where it is going to be located the file to be processed and also the file name.
 3. In the same folder, you will find the results of the comparing process 
 
