@@ -7,6 +7,12 @@ The CVS input file should have the following characteristics:
 - Contain 2 fields: Image 1 and Image 2 with N records(the name of images). 
 - The name of the images will include its absolute path.
 
+Example of the file
+
+<img width="332" alt="testImage_Comparer" src="https://user-images.githubusercontent.com/19366361/64875746-14f0c180-d624-11e9-92b3-4858f69ec94c.PNG">
+
+
+
 Outputs: 
 In the CVS resulting you will find the following 4 fields:
  
